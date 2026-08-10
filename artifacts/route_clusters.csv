@@ -1,0 +1,54 @@
+Region,Product Name,Factory,Orders,Avg_Lead_Time,Avg_Distance,Avg_Margin,Total_Sales,Total_Gross_Profit,Cluster,Cluster_Label
+Gulf,Lickable Wallpaper,Secret Factory,10,5.619,596.7297714061908,0.5,740.0,370.0,0,Low-Margin (Efficient shipping)
+Atlantic,Wonka Bar - Milk Chocolate,Wicked Choccy's,639,5.537902973395931,761.2050567406708,0.6492307692307693,7592.0,4928.96,0,Low-Margin (Efficient shipping)
+Gulf,Wonka Gum,Secret Factory,26,5.348846153846154,746.3316480209197,0.52,150.0,78.0,0,Low-Margin (Efficient shipping)
+Atlantic,Wonka Gum,Secret Factory,37,5.342702702702703,722.303549485156,0.52,211.25,109.85,0,Low-Margin (Efficient shipping)
+Atlantic,Wonka Bar - Triple Dazzle Caramel,Wicked Choccy's,558,5.284193548387097,712.5432881896364,0.6533333333333333,7822.5,5110.7,0,Low-Margin (Efficient shipping)
+Gulf,Fun Dip,Sugar Shack,1,5.17,982.4058261468216,0.3999999999999999,1.5,0.6,0,Low-Margin (Efficient shipping)
+Pacific,Wonka Bar - Fudge Mallows,Lot's O' Nuts,569,5.158101933216169,621.3087295671614,0.6666666666666666,8024.400000000001,5349.6,0,Low-Margin (Efficient shipping)
+Pacific,Wonka Bar - Nutty Crunch Surprise,Lot's O' Nuts,572,5.051066433566434,611.7684574515622,0.7134670487106017,7384.84,5268.84,0,Low-Margin (Efficient shipping)
+Atlantic,Lickable Wallpaper,Secret Factory,35,4.9474285714285715,740.3936848236375,0.5,2780.0,1390.0,0,Low-Margin (Efficient shipping)
+Pacific,Wonka Bar -Scrumdiddlyumptious,Lot's O' Nuts,672,4.935014880952381,609.3351674884592,0.6944444444444444,8884.8,6170.0,0,Low-Margin (Efficient shipping)
+Interior,Fun Dip,Sugar Shack,1,4.78,643.6147664235315,0.4,4.5,1.8,0,Low-Margin (Efficient shipping)
+Gulf,Wonka Bar - Triple Dazzle Caramel,Wicked Choccy's,330,4.670090909090909,342.9011657568346,0.6533333333333334,4586.25,2996.35,0,Low-Margin (Efficient shipping)
+Interior,Fizzy Lifting Drinks,Sugar Shack,2,4.645,647.3283572451177,0.6,18.75,11.25,0,Low-Margin (Efficient shipping)
+Gulf,Wonka Bar - Milk Chocolate,Wicked Choccy's,333,4.501501501501502,355.207828978098,0.6492307692307693,4407.0,2861.16,0,Low-Margin (Efficient shipping)
+Interior,Lickable Wallpaper,Secret Factory,15,4.418,332.3923961044578,0.5,1420.0,710.0,0,Low-Margin (Efficient shipping)
+Interior,Wonka Gum,Secret Factory,29,4.257586206896551,452.83827557349485,0.52,140.0,72.8,0,Low-Margin (Efficient shipping)
+Pacific,Everlasting Gobstopper,Secret Factory,1,3.43,793.8114370646458,0.8,60.0,48.0,0,Low-Margin (Efficient shipping)
+Interior,Laffy Taffy,Sugar Shack,1,2.44,651.0419480667039,0.6231155778894473,1.99,1.24,0,Low-Margin (Efficient shipping)
+Gulf,Hair Toffee,The Other Factory,1,1.23,573.5041386993003,0.7777777777777778,9.0,7.0,0,Low-Margin (Efficient shipping)
+Pacific,Wonka Bar - Triple Dazzle Caramel,Wicked Choccy's,676,8.17026627218935,2152.1344067373034,0.6533333333333334,9731.25,6357.75,1,Consistently Slow
+Pacific,Wonka Bar - Milk Chocolate,Wicked Choccy's,666,8.132852852852853,2137.667510999617,0.6492307692307693,8794.5,5709.66,1,Consistently Slow
+Gulf,Laffy Taffy,Sugar Shack,2,8.08,1606.677263384194,0.6231155778894473,21.89,13.64,1,Consistently Slow
+Atlantic,Wonka Bar - Nutty Crunch Surprise,Lot's O' Nuts,490,7.8715918367346935,2021.836439397471,0.7134670487106017,6480.93,4623.93,1,Consistently Slow
+Atlantic,Wonka Bar -Scrumdiddlyumptious,Lot's O' Nuts,623,7.8678330658105935,2033.0953553730674,0.6944444444444444,8456.4,5872.5,1,Consistently Slow
+Atlantic,Wonka Bar - Fudge Mallows,Lot's O' Nuts,548,7.863248175182482,2017.583547457609,0.6666666666666666,7228.8,4819.2,1,Consistently Slow
+Gulf,Fizzy Lifting Drinks,Sugar Shack,1,7.57,1606.677263384194,0.6,15.0,9.0,1,Consistently Slow
+Gulf,Wonka Bar -Scrumdiddlyumptious,Lot's O' Nuts,310,7.351612903225806,1672.4783946431448,0.6944444444444444,4330.8,3007.5,1,Consistently Slow
+Gulf,Wonka Bar - Nutty Crunch Surprise,Lot's O' Nuts,296,7.181385135135136,1653.4488254274443,0.7134670487106017,3797.1200000000003,2709.12,1,Consistently Slow
+Gulf,Wonka Bar - Fudge Mallows,Lot's O' Nuts,291,7.139690721649485,1670.7639009305494,0.6666666666666666,3895.2000000000003,2596.8,1,Consistently Slow
+Pacific,Fizzy Lifting Drinks,Sugar Shack,1,7.91,1268.7862890197378,0.6,11.25,6.75,2,Congested / Low-Margin (High Risk)
+Pacific,Laffy Taffy,Sugar Shack,1,7.91,1171.2972579221907,0.6231155778894473,1.99,1.24,2,Congested / Low-Margin (High Risk)
+Atlantic,Hair Toffee,The Other Factory,1,7.59,943.7070243196732,0.7777777777777778,22.5,17.5,2,Congested / Low-Margin (High Risk)
+Gulf,Everlasting Gobstopper,Secret Factory,1,7.15,1070.168074693799,0.8,40.0,32.0,2,Congested / Low-Margin (High Risk)
+Atlantic,SweeTARTS,Sugar Shack,5,7.098000000000001,1108.1200181051377,0.4666666666666667,36.0,16.8,2,Congested / Low-Margin (High Risk)
+Atlantic,Nerds,Sugar Shack,4,6.8875,1098.7249008548747,0.4666666666666666,15.0,7.0,2,Congested / Low-Margin (High Risk)
+Interior,Everlasting Gobstopper,Secret Factory,1,6.6,816.3534738129943,0.8,30.0,24.0,2,Congested / Low-Margin (High Risk)
+Pacific,Lickable Wallpaper,Secret Factory,34,6.546764705882353,1470.3573435818853,0.5,2920.0,1460.0,2,Congested / Low-Margin (High Risk)
+Interior,SweeTARTS,Sugar Shack,4,6.5325,1048.742939038434,0.4666666666666666,19.5,9.1,2,Congested / Low-Margin (High Risk)
+Atlantic,Fun Dip,Sugar Shack,1,6.41,1109.0323774620806,0.3999999999999999,6.0,2.4,2,Congested / Low-Margin (High Risk)
+Interior,Wonka Bar -Scrumdiddlyumptious,Lot's O' Nuts,459,6.3504357298474945,1118.8421231557202,0.6944444444444444,6202.8,4307.5,2,Congested / Low-Margin (High Risk)
+Pacific,Hair Toffee,The Other Factory,2,6.34,1444.1066853479447,0.7777777777777778,45.0,35.0,2,Congested / Low-Margin (High Risk)
+Interior,Wonka Bar - Nutty Crunch Surprise,Lot's O' Nuts,452,6.258429203539823,1155.7369502385984,0.7134670487106017,5912.06,4218.06,2,Congested / Low-Margin (High Risk)
+Interior,Wonka Bar - Fudge Mallows,Lot's O' Nuts,410,6.233975609756097,1144.8361067257372,0.6666666666666666,5742.0,3828.0,2,Congested / Low-Margin (High Risk)
+Atlantic,Laffy Taffy,Sugar Shack,6,6.076666666666667,1093.0028529079482,0.6231155778894473,27.86,17.36,2,Congested / Low-Margin (High Risk)
+Pacific,Wonka Gum,Secret Factory,28,5.993214285714286,1428.8978293916662,0.52,96.25,50.05,2,Congested / Low-Margin (High Risk)
+Atlantic,Fizzy Lifting Drinks,Sugar Shack,2,5.84,1088.4174242476688,0.6,33.75,20.25,2,Congested / Low-Margin (High Risk)
+Interior,Wonka Bar - Triple Dazzle Caramel,Wicked Choccy's,451,5.763924611973393,890.1713774953026,0.6533333333333334,6345.0,4145.4,2,Congested / Low-Margin (High Risk)
+Interior,Wonka Bar - Milk Chocolate,Wicked Choccy's,499,5.71557114228457,892.4840693281137,0.6492307692307692,6074.25,3943.59,2,Congested / Low-Margin (High Risk)
+Pacific,SweeTARTS,Sugar Shack,1,5.35,1452.8934973509945,0.4666666666666666,6.0,2.8,2,Congested / Low-Margin (High Risk)
+Pacific,Kazookles,The Other Factory,30,6.750666666666667,1623.6495103819389,0.0769230769230769,341.25,26.25,3,Low-Margin (Efficient shipping)
+Atlantic,Kazookles,The Other Factory,37,5.535135135135135,902.1299444506355,0.0769230769230769,484.25,37.25,3,Low-Margin (Efficient shipping)
+Interior,Kazookles,The Other Factory,11,4.8100000000000005,485.49016861674335,0.0769230769230769,126.75,9.75,3,Low-Margin (Efficient shipping)
+Gulf,Kazookles,The Other Factory,18,4.328333333333333,453.8023373038734,0.0769230769230769,253.5,19.5,3,Low-Margin (Efficient shipping)
